@@ -11,6 +11,8 @@ Upstream: https://gitlab.freedesktop.org/mesa/mesa
 
 这些是预编译输出包，不含源码、补丁或构建脚本。上传后以 Release 资产保存，不进入 Git 文件树。
 
+目标环境：**FoxOS glibc 版**（不是 bionic）。
+
 | 文件 | 版本 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
 | [turnip-23.3.0.tar.gz](https://github.com/Foxos-v2/Foxos-turnip/releases/download/turnip-packages/turnip-23.3.0.tar.gz) | 23.3.0 | 2,008,882 | `895e18af8d11c8df513604e6e4ac6fa81cdcdfd64499a8827d829c45d2a45f5d` |

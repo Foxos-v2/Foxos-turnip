@@ -27,15 +27,12 @@ Upstream: https://gitlab.freedesktop.org/mesa/mesa
 
 ## 包结构
 
-以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。
+以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。表格中的 `<br>` 表示换行。
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 23.3.0, 24.1.0.2077, 24.3.0-r10, 24.3.0, 25.0.0-r5, 25.1.0-r1, 25.2.0, 25.3.0, 26.1.0-2, 26.1.0-fix | 根目录: `lib`  
-`lib`: `libvulkan_freedreno.so` |
-| 24.0.0-32 | 根目录: `lib`, `lib32`  
-`lib`: `libvulkan_freedreno.so`  
-`lib32`: `libvulkan_freedreno.so` |
+| 23.3.0, 24.1.0.2077, 24.3.0, 24.3.0-r10, 25.0.0-r5, 25.1.0-r1, 25.2.0, 25.3.0, 26.1.0-2, 26.1.0-fix | `lib`: `libvulkan_freedreno.so` |
+| 24.0.0-32 | `lib`: `libvulkan_freedreno.so`<br>`lib32`: `libvulkan_freedreno.so` |
 
 ## 上游与后续更新
 
